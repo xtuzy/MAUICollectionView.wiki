@@ -1,0 +1,1 @@
+MAUICollectionView is a implementation of CollectionView base on ScrollView. It not use native RecyclerView or UICollectionView, but it uses the same principle to achieve high performance.
